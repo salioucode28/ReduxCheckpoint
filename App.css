@@ -1,0 +1,136 @@
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+/* Conteneur principal */
+.container {
+  width: 90%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  padding: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Titre */
+h1 {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+/* Formulaire d’ajout */
+form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  flex: 2; /* colonne plus large */
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+button {
+  flex: 1; /* colonne plus large */
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #667eea;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #764ba2;
+  transform: scale(1.05);
+}
+
+/* Liste des tâches */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #eef2ff;
+  transform: translateX(5px);
+}
+
+/* Texte de la tâche */
+li span {
+  flex: 2; /* plus de largeur pour le texte */
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Boutons */
+li button {
+  flex: 1; /* colonne élargie */
+  margin-left: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  border-radius: 8px;
+}
+
+li button:first-of-type {
+  background: #28a745;
+}
+
+li button:first-of-type:hover {
+  background: #218838;
+}
+
+li button:last-of-type {
+  background: #dc3545;
+}
+
+li button:last-of-type:hover {
+  background: #b02a37;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
